@@ -44,8 +44,8 @@ Using the HoughLinesP(),detect line co-ordinates for every points in the images.
 ## Program 
 ##  Developed By
 
-* **Name:** Shree Chandru R
-* **Register No:** 212224230264
+* **Name:** PRIYADHARSHAN U
+* **Register No:** 212225220075
 
 ### Input image and grayscale image
 ```
